@@ -29,3 +29,14 @@ body{
 .titulo p{
     line-height: 1px;
 }
+.post-body{
+    display:flex;
+    padding: 5px;
+}
+.iconos{
+    width: 95%;
+    font-size: 15px;
+}
+.comentario{
+    padding: 10px;
+}
